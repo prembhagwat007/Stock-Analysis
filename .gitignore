@@ -1,0 +1,10 @@
+# Python / virtual environment
+.venv/
+__pycache__/
+*.pyc
+
+# Windows launcher files (only needed on your own PC)
+run_SE.bat
+Create_Desktop_Shortcut.bat
+create_shortcut.ps1
+se.ico
